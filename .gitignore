@@ -1,11 +1,8 @@
-# Only track root metadata and product models one category deep.
 *
 !/.gitignore
 !/.gitattributes
 !/README.md
 !/LICENSE
-!/*/
-!/*/*_*.blend
-.*
-!/.gitignore
-!/.gitattributes
+!/Models/
+!/Models/*.blend
+/Models/.*
